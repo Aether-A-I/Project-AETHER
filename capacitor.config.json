@@ -1,0 +1,9 @@
+{
+  "appId": "com.aether.personalai",
+  "appName": "Aether",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#07090f"
+  }
+}
